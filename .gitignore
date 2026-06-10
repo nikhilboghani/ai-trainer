@@ -1,25 +1,17 @@
-# Dependencies
 node_modules/
-**/node_modules/
-
-# Build output
+/backend/node_modules
+/frontend/node_modules
 dist/
-**/dist/
+build/
 .next/
-**/.next/
-out/
-**/out/
-
-# Runtime/user data
-uploads/
-**/uploads/
-
-# Environment files
-.env
-**/.env
-.env.local
-**/.env.local
-
-# Logs and caches
-npm-debug.log*
 *.tsbuildinfo
+package-lock.json
+**/package-lock.json
+.env
+.env.*
+.DS_Store
+*.log
+coverage/
+.idea/
+.vscode/
+*.sublime-project
